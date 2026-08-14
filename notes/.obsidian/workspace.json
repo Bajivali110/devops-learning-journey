@@ -1,0 +1,203 @@
+{
+  "main": {
+    "id": "ef68be01618088ae",
+    "type": "split",
+    "children": [
+      {
+        "id": "d08dd058c710d603",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3f431207cf9f1533",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9fabc0d9ce0ebbeb",
+    "type": "split",
+    "children": [
+      {
+        "id": "999d33d90425a050",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e6d5cd65b63387f6",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "6ae893a92d10359f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "1ea924a7fc4fa668",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "eacf8610942df421",
+    "type": "split",
+    "children": [
+      {
+        "id": "74d3227783039b31",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1c65c48c718944d0",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Career-Planning/What-is-Platform-Engineering.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "9a83b3e6355222a6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Career-Planning/What-is-Platform-Engineering.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "a1f841dca08dfe27",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "eba5f7ad226de0bc",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "d4332bfd6a0a72cd",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Career-Planning/What-is-Platform-Engineering.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "3f431207cf9f1533",
+  "lastOpenFiles": [
+    "devops-learning-journey/notes/Python-Basics",
+    "devops-learning-journey/notes/Career-Planning/What-is-Platform-Engineering.md",
+    "devops-learning-journey/notes/Career-Planning",
+    "devops-learning-journey/python-scripts",
+    "devops-learning-journey/notes",
+    "devops-learning-journey/README.md",
+    "devops-learning-journey",
+    "Career-Planning/What-is-Platform-Engineering.md",
+    "Pasted image 20260813083956.png",
+    "Pasted image 20260813083518.png",
+    "Welcome.md",
+    "Career-Planning",
+    "Python-Basics"
+  ]
+}
